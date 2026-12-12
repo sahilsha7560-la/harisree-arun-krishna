@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════
-   WEDDING INVITATION – Harisree & Arun Krishna
+   WEDDING INVITATION – Arun Krishna & Harisree
    Color Palette:
      Royal Blue  → #1a3a6b / #1e4d8c / #2460b0
      Deep Navy   → #0d2240
@@ -853,6 +853,7 @@ body {
   gap: 28px;
   max-width: 1340px;
   margin: 0 auto;
+  align-items: flex-start;
 }
 
 .event-card {
@@ -986,35 +987,61 @@ body {
   padding-top: 28px;
 }
 
-/* Venue photo at the top of an event card (Guruvayoor Temple) */
-.event-photo {
+/* Full-width Guruvayoor image section */
+.temple-section {
   position: relative;
-  margin: -40px -36px 26px;
-  height: 210px;
+  width: 100%;
+  height: clamp(440px, 80vh, 700px);
   overflow: hidden;
-  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+  background: var(--blue-deep);
 }
 
-.event-photo::after {
-  content: '';
+.temple-img {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(10, 44, 58, 0) 55%, rgba(10, 44, 58, 0.55) 100%);
-  pointer-events: none;
-}
-
-.event-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 55%;
+  object-position: center 40%;
   display: block;
-  transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-.event-card:hover .event-photo img {
-  transform: scale(1.05);
+.temple-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 44, 58, 0.1) 0%, rgba(10, 44, 58, 0.05) 30%, rgba(10, 44, 58, 0.7) 62%, rgba(10, 44, 58, 0.92) 100%);
 }
+
+.temple-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 48px;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--cream);
+}
+
+.temple-tag {
+  font-family: var(--font-serif);
+  font-size: 0.8rem;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #f0d78a;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+  margin-bottom: 4px;
+}
+
+.temple-title {
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  line-height: 1.15;
+  color: var(--cream);
+  text-shadow: 0 3px 24px rgba(0, 0, 0, 0.55);
+  margin-bottom: 6px;
+}
+
 
 .btn-loc {
   display: inline-flex;

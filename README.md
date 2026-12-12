@@ -1,4 +1,4 @@
-# Harisree & Arun Krishna – Wedding Invitation
+# Arun Krishna & Harisree – Wedding Invitation
 
 Static site (HTML/CSS/JS). Open index.html or deploy the folder as-is (Netlify/Vercel/Render static).
 
@@ -8,3 +8,5 @@ Static site (HTML/CSS/JS). Open index.html or deploy the folder as-is (Netlify/V
 - Gallery: gallery-1/2.jpg (2:3 portrait, object-fit cover); replace the files to change photos
 - og.jpg: link-preview image (1200x630). After deployment, set og:url / og:image / twitter:image in index.html to the real https URL
 - Maps: Ceremony and Reception use the supplied Google Maps links. The Thalikettu card uses a Google Maps search for Guruvayur Sree Krishna Temple; swap in an exact share link if preferred
+
+- Wedding Reception card is commented out in index.html (search "Wedding Reception (hidden"); remove the comment wrapper to show it again
