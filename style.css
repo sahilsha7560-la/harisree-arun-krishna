@@ -32,6 +32,7 @@
   --shadow-blue: rgba(17, 82, 109, 0.15);
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-script: 'Great Vibes', cursive;
+  --font-names: 'Parisienne', 'Great Vibes', cursive; /* couple names: clear capital letters */
   --font-caps: 'Cinzel', serif;
   --font-body: 'Lato', sans-serif;
   --radius: 16px;
@@ -185,8 +186,9 @@ body {
 
 .bride-name,
 .groom-name {
-  font-family: var(--font-script);
-  font-size: clamp(2.8rem, 7vw, 5rem);
+  font-family: var(--font-names);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 10vw, 4.8rem);
   color: var(--cream);
   line-height: 1.1;
 }
@@ -694,7 +696,7 @@ body {
 }
 
 .photo-fallback span {
-  font-family: var(--font-script);
+  font-family: var(--font-names);
   font-size: 3.4rem;
   color: var(--blue-royal);
 }
