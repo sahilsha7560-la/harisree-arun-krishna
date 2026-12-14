@@ -99,7 +99,7 @@
 
   // Add fade-in class to key sections
   const sections = document.querySelectorAll(
-    '.countdown-section, .invitation-section, .couple-section, .gallery-section, .temple-section, .event-section, .glimpses-section, .quote-section'
+    '.countdown-section, .invitation-section, .couple-section, .childhood-section, .gallery-section, .temple-section, .event-section, .glimpses-section, .quote-section'
   );
   sections.forEach(sec => {
     sec.style.opacity = '0';
@@ -114,6 +114,7 @@
     .countdown-section.visible,
     .invitation-section.visible,
     .couple-section.visible,
+    .childhood-section.visible,
     .gallery-section.visible,
     .temple-section.visible,
     .event-section.visible,

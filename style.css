@@ -1686,3 +1686,42 @@ body.scroll-locked {
   .inv-card { padding: 44px 20px; }
   .inv-cordially { font-size: 1.05rem; line-height: 1.7; }
 }
+
+/* ─── LITTLE ONES (childhood photos) ─── */
+.childhood-section {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.childhood-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 4vw, 40px);
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.childhood-card {
+  margin: 0;
+  padding: clamp(6px, 1.6vw, 12px);
+  background: var(--white);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px var(--shadow-blue);
+}
+
+.childhood-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: calc(var(--radius) - 6px);
+}
+
+.childhood-card figcaption {
+  padding: 10px 2px 4px;
+  font-family: var(--font-names);
+  font-size: clamp(0.98rem, 4vw, 1.7rem);
+  color: var(--blue-royal);
+}
